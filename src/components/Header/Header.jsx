@@ -1,11 +1,11 @@
-import React, { useState } from 'react';
+import React from 'react';
 
-const Header = () => {
-    const [count, setCount] = useState(0);
+const Header = (props) => {
+    const {count, setCount} = props;
     return (
         <div>
             <h1>This is Header: {count}</h1>
-            <button onClick={()=>setCount(count + 1)}>Increment</button>
+            <button style={{background:'black', color: 'white'}} onClick={()=>setCount(count + 1)}>Increment</button>
         </div>
     );
 };

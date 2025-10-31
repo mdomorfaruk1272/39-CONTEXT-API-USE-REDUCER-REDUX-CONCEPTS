@@ -1,1 +1,1 @@
-# 39-1 Module overview about state management
+# 39-2 share state with sibmiling component
