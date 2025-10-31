@@ -1,1 +1,1 @@
-# 38-8 React Router Nested Routes
+# 39-7 Shortcut destructuring of props

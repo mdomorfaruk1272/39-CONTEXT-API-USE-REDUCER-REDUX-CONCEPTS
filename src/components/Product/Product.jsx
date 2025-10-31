@@ -3,8 +3,9 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faShoppingCart } from '@fortawesome/free-solid-svg-icons';
 import { Link } from 'react-router';
 
-const Product = (props) => {
-    const { img, name, seller, price, stock, key } = props.product;
+const Product = ({ product, handleAddProduct, showAddToCart }) => {
+    // const {product, handleAddProduct} = props;
+    const { img, name, seller, price, stock, key } = product;
     return (
         <div className='product'>
             <div>
@@ -16,9 +17,9 @@ const Product = (props) => {
                 <p><small>By: {seller}</small></p>
                 <p>${price}</p>
                 <p><small>Only {stock} left in stock - Order soon</small></p>
-               { props.showAddToCart === true && <button 
+               { showAddToCart === true && <button
                 className='main-button'
-                onClick={() => props.handleAddProduct(props.product)}
+                onClick={() => handleAddProduct(product)}
                 ><FontAwesomeIcon icon={faShoppingCart}></FontAwesomeIcon>  add to cart</button>}
             </div>
         </div>
