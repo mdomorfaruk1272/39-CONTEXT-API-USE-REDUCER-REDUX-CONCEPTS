@@ -1,6 +1,5 @@
-# 39-5 update context API from any child Component
+# 39-6 filter data based on dynamic context change
 
-## We can pass array, object in context.Provider props.
-
-### ==> const [category, setCategory] = useState(0)
-### ==> <CategoriesContext.Provider props={[category, setCategory]} ></>
+## If we want to re-call the useEffect hook by according any variable/data. 
+## We need to add this variable/data in array item. 
+## And push this array 2nd arg of useEffect.
