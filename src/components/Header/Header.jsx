@@ -1,11 +1,13 @@
-import React from 'react';
+import React, { useContext } from 'react';
+import { CategoryContext } from "../../App.jsx";
 
-const Header = (props) => {
-    const {count, setCount} = props;
+const Header = () => {
+    const [category, setCategory] = useContext(CategoryContext);
+
     return (
         <div>
-            <h1>This is Header: {count}</h1>
-            <button style={{background:'black', color: 'white'}} onClick={()=>setCount(count + 1)}>Increment</button>
+            <h1>This is Header: {category}</h1>
+            <button style={{background:'black', color: 'white'}} onClick={()=>setCategory(category + 1)}>Increment</button>
         </div>
     );
 };
